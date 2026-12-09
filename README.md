@@ -1,16 +1,18 @@
-## Hi there 👋
+<p align="center">
+  <img src="assets/hero.svg" alt="Prashant Kamath — developer working on web interfaces and C projects" width="100%">
+</p>
 
-<!--
-**Prashant-Kamath/Prashant-Kamath** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I’m Prashant
 
-Here are some ideas to get you started:
+I build web interfaces and work on projects in C. I enjoy refining how an interface feels to use and understanding how the code underneath it works.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I work on
+
+| Focus | What I build |
+| :--- | :--- |
+| **Web interfaces** | Responsive layouts, reusable components, and personal sites |
+| **C programming** | Small programs that help me understand how data and control flow fit together |
+
+## Toolkit
+
+`Svelte` · `JavaScript` · `HTML` · `CSS` · `C` · `Git`
