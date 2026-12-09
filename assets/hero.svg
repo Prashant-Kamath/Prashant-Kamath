@@ -2,29 +2,28 @@
   <title>Prashant Kamath</title>
   <style>
     @media (prefers-reduced-motion: no-preference) {
-      .waveform { animation: draw-waveform 1.25s ease-out both; }
-      .playhead { animation: scrub-timeline 3.8s .35s ease-in-out both; }
-      .terminal-code { animation: show-code 1s .65s ease-out both; }
-      .signal { animation: send-signal 1.2s 1.05s ease-out both; }
+      .waveform { animation: draw-waveform 7.5s ease-in-out infinite; }
+      .playhead { animation: scrub-timeline 7.5s ease-in-out infinite; }
+      .terminal-code { animation: show-code 7.5s ease-in-out infinite; }
+      .signal { animation: send-signal 7.5s ease-out infinite; }
     }
     @keyframes draw-waveform {
-      from { stroke-dashoffset: 1; }
-      to { stroke-dashoffset: 0; }
+      0%, 100% { stroke-dashoffset: 1; }
+      22%, 79% { stroke-dashoffset: 0; }
     }
     @keyframes scrub-timeline {
-      0% { transform: translateX(-132px); opacity: .35; }
-      18% { opacity: 1; }
-      69% { transform: translateX(37px); }
-      100% { transform: translateX(0); }
+      0%, 100% { transform: translateX(-132px); opacity: .5; }
+      12%, 88% { opacity: 1; }
+      48%, 58% { transform: translateX(35px); }
     }
     @keyframes show-code {
-      from { opacity: .12; transform: translateX(-9px); }
-      to { opacity: .72; transform: translateX(0); }
+      0%, 100% { opacity: .24; transform: translateX(-7px); }
+      29%, 83% { opacity: .72; transform: translateX(0); }
     }
     @keyframes send-signal {
-      0% { r: 4px; opacity: 0; }
-      20% { opacity: .8; }
-      100% { r: 17px; opacity: 0; }
+      0%, 12% { r: 4px; opacity: 0; }
+      18% { opacity: .8; }
+      36%, 100% { r: 17px; opacity: 0; }
     }
   </style>
   <defs>
