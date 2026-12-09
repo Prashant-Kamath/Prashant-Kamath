@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="304" viewBox="0 0 1120 304">
+  <title>Prashant Kamath</title>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#101624"/>
+      <stop offset="1" stop-color="#171631"/>
+    </linearGradient>
+    <radialGradient id="light" cx=".79" cy=".48" r=".48">
+      <stop stop-color="#473988" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#171631" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x2="1" y2="1">
+      <stop stop-color="#8ff3d9"/>
+      <stop offset="1" stop-color="#c2adff"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#c2adff" opacity=".25"/>
+    </pattern>
+    <clipPath id="frame">
+      <rect width="1120" height="304" rx="24"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1120" height="304" fill="url(#background)"/>
+    <rect width="1120" height="304" fill="url(#light)"/>
+    <path d="M652 0H1120V304H563Z" fill="url(#grid)"/>
+    <path d="m692 0-89 304m121-304-89 304" fill="none" stroke="#c2adff" opacity=".14"/>
+    <path d="M660 155h61l36-36m199-22h62l31-31h71m-133 121h38l29 29h66m-321-11-52 52h-55"
+          fill="none" stroke="#9484d4" stroke-width="1.5" opacity=".6"/>
+    <circle cx="660" cy="155" r="4" fill="#8ff3d9"/>
+    <circle cx="692" cy="257" r="4" fill="#baabff"/>
+    <rect x="761" y="54" width="273" height="161" rx="13" fill="#232441" stroke="#7365ad" stroke-width="1.5"/>
+    <path d="M761 84h273" stroke="#7365ad" stroke-width="1.5"/>
+    <circle cx="778" cy="69" r="3" fill="#b3a0f5"/>
+    <circle cx="790" cy="69" r="3" fill="#b3a0f5" opacity=".65"/>
+    <circle cx="802" cy="69" r="3" fill="#b3a0f5" opacity=".4"/>
+    <rect x="784" y="100" width="227" height="67" rx="5" fill="#38325d"/>
+    <path d="M800 147l39-28 24 15 34-22 39 20 18-11 41 26" fill="none" stroke="#b3a0f5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="786" y="180" width="76" height="5" rx="2.5" fill="#a38cd9"/>
+    <rect x="875" y="180" width="54" height="5" rx="2.5" fill="#a38cd9" opacity=".55"/>
+    <rect x="724" y="140" width="231" height="105" rx="12" fill="#131d31" stroke="url(#accent)" stroke-width="1.5"/>
+    <path d="M724 167h231" stroke="#435473"/>
+    <circle cx="740" cy="153" r="3" fill="#8ff3d9"/>
+    <path d="m750 189 9 8-9 8m20 0h13" fill="none" stroke="#8ff3d9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M800 193h43m10 0h50m-103 11h65m-65 15h38m10 0h38" fill="none" stroke="#ad9fed" stroke-width="4" stroke-linecap="round" opacity=".72"/>
+    <rect x="57" y="59" width="30" height="3" rx="1.5" fill="#8ff3d9"/>
+    <text x="100" y="66" fill="#b7f5e7" font-size="19" letter-spacing="2.4" font-family="Consolas, monospace">DEVELOPER</text>
+    <text x="53" y="144" fill="#f2f4ff" font-size="74" font-weight="700" letter-spacing="-2" font-family="Segoe UI, Arial, sans-serif">Prashant</text>
+    <text x="53" y="222" fill="url(#accent)" font-size="74" font-weight="700" letter-spacing="-2" font-family="Segoe UI, Arial, sans-serif">Kamath</text>
+    <text x="58" y="269" fill="#d1d7ed" font-size="22" font-family="Segoe UI, Arial, sans-serif">Web interfaces · C programming</text>
+  </g>
+  <rect x=".75" y=".75" width="1118.5" height="302.5" rx="23.25" fill="none" stroke="#514d7a" stroke-width="1.5"/>
+</svg>
